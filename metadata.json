@@ -1,0 +1,6 @@
+{
+  "name": "AgriGuard AI",
+  "description": "AI-Based Crop Disease Detection and Early Warning System for leaf disease diagnosis, weather-linked outbreak alerts, and crop health management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
